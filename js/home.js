@@ -11,10 +11,9 @@
     <div class="game-cell anim-rise">
       <a class="game-card" href="games/${g.slug}/index.html" data-slug="${g.slug}" aria-label="${g.title}">
         <span class="game-card__badge">TODAY ✓</span>
-        ${Shell.cardArt(g.art)}
         <div class="game-card__body">
           <span class="game-card__title">${g.title}</span>
-          <span class="game-card__sub">${T(g.tagKey)}</span>
+          ${Shell.cardArt(g.art)}
         </div>
       </a>
     </div>`).join("");

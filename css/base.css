@@ -197,8 +197,8 @@ body[data-page="home"] .site-header .icon-btn { width: 44px; height: 44px; }
 }
 .game-grid {
   width: 100%;
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 400px));
   justify-content: center;
   gap: 24px;
   margin-top: 28px;
@@ -207,8 +207,7 @@ body[data-page="home"] .site-header .icon-btn { width: 44px; height: 44px; }
 
 /* ---------- Game cards (lessgames measured parity) ---------- */
 .game-cell { width: 100%; position: relative; }
-@media (min-width: 640px) { .game-cell { width: calc(50% - 12px); min-width: 340px; max-width: 420px; } }
-@media (min-width: 980px) { .game-cell { width: calc(33.333% - 16px); } }
+@media (min-width: 640px) { .game-cell { width: auto; max-width: 400px; } }
 
 .game-card {
   position: relative;
@@ -234,7 +233,7 @@ body[data-page="home"] .site-header .icon-btn { width: 44px; height: 44px; }
 .game-card__body {
   position: relative;
   z-index: 2;
-  padding: 14px 22px;
+  padding: 20px 22px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -244,19 +243,12 @@ body[data-page="home"] .site-header .icon-btn { width: 44px; height: 44px; }
 .game-card__title {
   font-family: var(--font-display);
   font-weight: 600;
-  font-size: clamp(24px, 4.2vw, 34px);
+  font-size: clamp(26px, 4.4vw, 36px);
   letter-spacing: -0.015em;
   text-align: center;
   line-height: 1.2;
   color: var(--fg);
   opacity: .92;
-}
-.game-card__sub {
-  margin-top: 5px;
-  font-size: 12.5px;
-  color: var(--fg-muted);
-  text-align: center;
-  max-width: 30ch;
 }
 .game-card__badge {
   position: absolute;
@@ -276,20 +268,20 @@ body[data-page="home"] .site-header .icon-btn { width: 44px; height: 44px; }
 }
 .game-card.is-done .game-card__badge { opacity: 1; transform: none; }
 
-/* decorative corner pictogram (readable, quiet) */
+
+/* centered icon below title */
 .game-card__art {
-  position: absolute;
-  right: -8px;
-  bottom: -6px;
-  width: 56%;
-  max-width: 230px;
+  position: static;
+  width: 96px;
+  max-width: 40%;
   z-index: 1;
-  opacity: 0.9;
+  opacity: 0.95;
   pointer-events: none;
+  margin-top: 10px;
   transition: transform var(--dur-med) var(--ease-out);
 }
 @media (hover: hover) {
-  .game-card:hover .game-card__art { transform: translate(-3px, -3px) scale(1.04); }
+  .game-card:hover .game-card__art { transform: scale(1.08); }
 }
 
 /* countdown strip Ã¢â‚¬â€ quieter */
