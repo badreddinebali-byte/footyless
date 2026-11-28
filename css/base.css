@@ -214,10 +214,10 @@ body[data-page="home"] .site-header .icon-btn { width: 44px; height: 44px; }
 
 /* ---------- Game cards (lessgames measured parity) ---------- */
 .game-cell { width: 100%; position: relative; }
-"@media (max-width: 895px) {
+@media (max-width: 895px) {
   .game-grid { grid-template-columns: minmax(0, 400px); width: 100%; }
   .game-cell:last-child:nth-child(odd) { grid-column: auto; }
-}"
+}
 
 .game-card {
   position: relative;
