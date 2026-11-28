@@ -148,6 +148,13 @@ ul, ol { list-style: none; }
   gap: 1px;
   user-select: none;
 }
+/* home header wordmark: lessgames-scale (48px @ 1000vw, scales down on phones) */
+.home-main .site-header .wordmark {
+  font-size: clamp(30px, 4.8vw, 48px);
+  letter-spacing: -0.025em;
+}
+.home-main .site-header { height: 72px; }
+.home-main .site-header .icon-btn { width: 44px; height: 44px; }
 .wordmark .ball-dot {
   width: 0.42em;
   height: 0.42em;
